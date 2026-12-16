@@ -1,0 +1,75 @@
+{
+  "name": "tryvox",
+  "version": "0.1.0",
+  "description": "Official Node.js and TypeScript SDK for the TryVox voice API: calls, numbers, voice applications, AI agent calls, call records, recordings, webhooks and VoxML.",
+  "keywords": [
+    "tryvox",
+    "voice",
+    "telephony",
+    "voip",
+    "sip",
+    "voxml",
+    "ivr",
+    "ai-agents",
+    "sdk"
+  ],
+  "license": "MIT",
+  "author": "TryVox <developers@tryvox.io>",
+  "homepage": "https://docs.tryvox.io",
+  "repository": "github:tryvox-io/tryvox-node",
+  "bugs": {
+    "url": "https://github.com/tryvox-io/tryvox-node/issues"
+  },
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "scripts": {
+    "build": "tsup",
+    "generate": "node scripts/generate.mjs",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write . && eslint . --fix",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/node": "18.19.130",
+    "eslint": "9.39.5",
+    "openapi-typescript": "7.13.0",
+    "prettier": "3.10.3",
+    "tsup": "8.5.1",
+    "typescript": "5.9.3",
+    "typescript-eslint": "8.76.0",
+    "vitest": "3.2.7"
+  }
+}
