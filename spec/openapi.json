@@ -16367,8 +16367,7 @@
               }
             }
           }
-        },
-        "x-tryvox-source": "sdk/httputil.ErrorBody"
+        }
       },
       "PaginationMeta": {
         "type": "object",
@@ -16395,8 +16394,7 @@
             "description": "Rows across all pages.",
             "minimum": 0
           }
-        },
-        "x-tryvox-source": "sdk/httputil.Meta"
+        }
       },
       "CallCreateRequest": {
         "type": "object",
@@ -16511,8 +16509,7 @@
             "description": "Signs this call's callbacks (see the webhooks section). Write-only: never returned.",
             "writeOnly": true
           }
-        },
-        "x-tryvox-source": "voice-service dto.MakeCallRequest"
+        }
       },
       "Call": {
         "type": "object",
@@ -16602,8 +16599,7 @@
             "type": "string",
             "description": "Raw hangup cause once ended, such as NORMAL_CLEARING, USER_BUSY, NO_ANSWER or CALL_REJECTED. Absent while live."
           }
-        },
-        "x-tryvox-source": "voice-service dto.CallResponse"
+        }
       },
       "TransferRequest": {
         "type": "object",
@@ -16676,8 +16672,7 @@
             "description": "Legacy single-destination form: VoxML URL for the B leg.",
             "format": "uri"
           }
-        },
-        "x-tryvox-source": "voice-service dto.TransferRequest"
+        }
       },
       "Transfer": {
         "type": "object",
@@ -16691,8 +16686,7 @@
             "description": "Identifies the smart transfer. Echoed as TransferID in the hangup webhook and transfer.id in the call record.",
             "format": "uuid"
           }
-        },
-        "x-tryvox-source": "voice-service dto.TransferResponse"
+        }
       },
       "RecordStartRequest": {
         "type": "object",
@@ -16735,8 +16729,7 @@
             ],
             "default": "POST"
           }
-        },
-        "x-tryvox-source": "voice-service dto.RecordRequest"
+        }
       },
       "PlayRequest": {
         "type": "object",
@@ -16780,8 +16773,7 @@
             "description": "Mix with the call audio instead of replacing it.",
             "default": false
           }
-        },
-        "x-tryvox-source": "voice-service dto.PlayRequest"
+        }
       },
       "SpeakRequest": {
         "type": "object",
@@ -16825,8 +16817,7 @@
             "description": "Mix with the call audio instead of replacing it.",
             "default": false
           }
-        },
-        "x-tryvox-source": "voice-service dto.SpeakRequest"
+        }
       },
       "DtmfRequest": {
         "type": "object",
@@ -16854,8 +16845,7 @@
             "description": "Tone length per digit, in milliseconds. Omit for the default.",
             "minimum": 1
           }
-        },
-        "x-tryvox-source": "voice-service dto.DTMFRequest"
+        }
       },
       "Number": {
         "type": "object",
@@ -17010,8 +17000,7 @@
                 "type": "boolean",
                 "description": "Whether the number is delegated to the sub-account."
               }
-            },
-            "x-tryvox-source": "number-service dto.NumberSubAccount"
+            }
           },
           "purchased_at": {
             "type": "string",
@@ -17115,8 +17104,7 @@
             "description": "Deprecated. Always 0.",
             "deprecated": true
           }
-        },
-        "x-tryvox-source": "number-service dto.NumberResponse"
+        }
       },
       "InventoryMeta": {
         "type": "object",
@@ -17142,8 +17130,7 @@
             "type": "boolean",
             "description": "Another page exists."
           }
-        },
-        "x-tryvox-source": "number-service inventory_handler.ListInventory"
+        }
       },
       "NumberSearchResult": {
         "type": "object",
@@ -17185,8 +17172,7 @@
             ],
             "default": "PAY_AS_YOU_GO"
           }
-        },
-        "x-tryvox-source": "number-service dto.PurchaseFromInventoryRequest"
+        }
       },
       "NumberAssignApplicationRequest": {
         "type": "object",
@@ -17200,8 +17186,7 @@
             "description": "The application ID.",
             "minLength": 1
           }
-        },
-        "x-tryvox-source": "number-service dto.AssignApplicationRequest"
+        }
       },
       "Cdr": {
         "type": "object",
@@ -17384,8 +17369,7 @@
             "description": "When the record was written.",
             "format": "date-time"
           }
-        },
-        "x-tryvox-source": "cdr-service dto.CDRResponse"
+        }
       },
       "CdrTransfer": {
         "type": "object",
@@ -17422,8 +17406,7 @@
             "type": "number",
             "description": "Charge for the transfer leg."
           }
-        },
-        "x-tryvox-source": "cdr-service domain.TransferDetail"
+        }
       },
       "CdrMedia": {
         "type": "object",
@@ -17476,8 +17459,7 @@
             "type": "string",
             "description": "What the verdict means."
           }
-        },
-        "x-tryvox-source": "cdr-service domain.MediaFlow"
+        }
       },
       "CdrDetailRecord": {
         "allOf": [
@@ -17621,8 +17603,7 @@
             "description": "Written.",
             "format": "date-time"
           }
-        },
-        "x-tryvox-source": "cdr-service dto.StreamCDRResponse"
+        }
       },
       "CdrDetail": {
         "type": "object",
@@ -17642,8 +17623,7 @@
             },
             "description": "Media streams on the call. Empty when none."
           }
-        },
-        "x-tryvox-source": "cdr-service dto.CDRDetailResponse"
+        }
       },
       "Recording": {
         "type": "object",
@@ -17746,8 +17726,7 @@
             "description": "Last changed.",
             "format": "date-time"
           }
-        },
-        "x-tryvox-source": "media-service dto.RecordingResponse"
+        }
       },
       "ApplicationCreateRequest": {
         "type": "object",
@@ -17826,8 +17805,7 @@
             "type": "boolean",
             "description": "Record calls on this application. Defaults to true on create. Recording is charged."
           }
-        },
-        "x-tryvox-source": "voice-service handler.CreateApplicationRequest"
+        }
       },
       "ApplicationUpdateRequest": {
         "type": "object",
@@ -17903,8 +17881,7 @@
             "type": "boolean",
             "description": "Record calls on this application. Defaults to true on create. Recording is charged."
           }
-        },
-        "x-tryvox-source": "voice-service handler.UpdateApplicationRequest"
+        }
       },
       "Application": {
         "type": "object",
@@ -17990,8 +17967,7 @@
             "description": "Last changed.",
             "format": "date-time"
           }
-        },
-        "x-tryvox-source": "voice-service domain.Application"
+        }
       },
       "AiIntegrationCreateRequest": {
         "type": "object",
@@ -18030,8 +18006,7 @@
             "additionalProperties": true,
             "description": "Provider-specific settings. LiveKit needs livekit_url (wss://…) and livekit_api_key, and takes livekit_destination_country (default IN) and livekit_sip_host. Retell takes retell_inbound_host; ElevenLabs takes workspace_id."
           }
-        },
-        "x-tryvox-source": "aiagent-service dto.CreateIntegrationRequest"
+        }
       },
       "AiIntegrationUpdateRequest": {
         "type": "object",
@@ -18079,8 +18054,7 @@
             "description": "Monthly spend cap in paise. 0 or less removes it.",
             "format": "int64"
           }
-        },
-        "x-tryvox-source": "aiagent-service dto.UpdateIntegrationRequest"
+        }
       },
       "AiIntegration": {
         "type": "object",
@@ -18176,8 +18150,7 @@
             "description": "Last changed.",
             "format": "date-time"
           }
-        },
-        "x-tryvox-source": "aiagent-service dto.IntegrationResponse"
+        }
       },
       "AiProviderList": {
         "type": "object",
@@ -18201,8 +18174,7 @@
             },
             "description": "Providers you can connect."
           }
-        },
-        "x-tryvox-source": "aiagent-service main.go /ai/providers"
+        }
       },
       "AiBindingCreateRequest": {
         "type": "object",
@@ -18230,8 +18202,7 @@
             "type": "string",
             "description": "ISO country of the number. Defaults from the number."
           }
-        },
-        "x-tryvox-source": "aiagent-service dto.CreateBindingRequest"
+        }
       },
       "AiBindingUpdateRequest": {
         "type": "object",
@@ -18270,8 +18241,7 @@
             ],
             "default": "sequential"
           }
-        },
-        "x-tryvox-source": "aiagent-service dto.UpdateBindingRequest"
+        }
       },
       "AiBinding": {
         "type": "object",
@@ -18339,8 +18309,7 @@
             "type": "string",
             "description": "How humans ring."
           }
-        },
-        "x-tryvox-source": "aiagent-service dto.BindingResponse"
+        }
       },
       "AiCallCreateRequest": {
         "type": "object",
@@ -18374,8 +18343,7 @@
             "type": "string",
             "description": "Your own reference, returned on every read of the call."
           }
-        },
-        "x-tryvox-source": "aiagent-service dto.StartCallRequest"
+        }
       },
       "AiCall": {
         "type": "object",
@@ -18463,8 +18431,7 @@
               "outbound"
             ]
           }
-        },
-        "x-tryvox-source": "aiagent-service dto.CallResponse"
+        }
       },
       "AiCallListItem": {
         "type": "object",
@@ -18598,8 +18565,7 @@
             "type": "string",
             "description": "Suggested next step."
           }
-        },
-        "x-tryvox-source": "aiagent-service handler.CallListItem"
+        }
       },
       "AiCallList": {
         "type": "object",
@@ -18725,15 +18691,13 @@
                   "default"
                 ]
               }
-            },
-            "x-tryvox-source": "account-service service.TransferSettingsEffective"
+            }
           },
           "editable": {
             "type": "boolean",
             "description": "false when this account can't change them."
           }
-        },
-        "x-tryvox-source": "account-service service.TransferSettingsView"
+        }
       },
       "TransferSettingsUpdateRequest": {
         "type": "object",
@@ -18769,7 +18733,6 @@
             ]
           }
         },
-        "x-tryvox-source": "account-service handler.UpdateTransferSettings",
         "minProperties": 1
       },
       "CallStatusWebhook": {
@@ -18969,8 +18932,7 @@
             "type": "string",
             "description": "The dialled leg, once joined."
           }
-        },
-        "x-tryvox-source": "voice-service dto.CallWebhookPayload"
+        }
       },
       "CallEndedEvent": {
         "type": "object",
@@ -19110,8 +19072,7 @@
             "type": "string",
             "description": "Declared but not populated today. Use recording.completed."
           }
-        },
-        "x-tryvox-source": "cdr-service service.CallEndedPayload"
+        }
       },
       "RecordingCompletedEvent": {
         "type": "object",
@@ -19194,8 +19155,7 @@
             "description": "Absolute URL to download the audio with your API credentials.",
             "format": "uri"
           }
-        },
-        "x-tryvox-source": "media-service service.RecordingCompletedPayload"
+        }
       },
       "CallResponse": {
         "type": "object",
