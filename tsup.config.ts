@@ -9,7 +9,6 @@ export default defineConfig({
   target: 'es2020',
   platform: 'neutral',
   splitting: false,
-  treeshake: true,
   outExtension({ format }) {
     return { js: format === 'cjs' ? '.cjs' : '.js' };
   },
