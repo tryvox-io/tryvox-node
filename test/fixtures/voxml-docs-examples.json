@@ -1,0 +1,641 @@
+[
+  {
+    "source": "getting-started/quickstart.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Hello! You are connected to TryVox.",
+          "language": "en-IN"
+        },
+        {
+          "verb": "Stream",
+          "url": "wss://your-app.com/ai-agent",
+          "track": "inbound_track"
+        }
+      ]
+    }
+  },
+  {
+    "source": "getting-started/webhooks.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Hello! I am your AI assistant. How can I help you today?",
+          "engine": "google",
+          "language": "en-US"
+        },
+        {
+          "verb": "Stream",
+          "url": "wss://your-app.com/ai-agent",
+          "track": "inbound_track"
+        }
+      ]
+    }
+  },
+  {
+    "source": "integrations/inbound-call.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Thanks for calling Acme. Connecting you now.",
+          "language": "en-IN"
+        },
+        {
+          "verb": "Dial",
+          "numbers": [
+            {
+              "number": "+919876543210"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "voice/conferences.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Conference",
+          "name": "team-meeting"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/conference.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Joining you to the team meeting."
+        },
+        {
+          "verb": "Conference",
+          "name": "team-meeting-2026-04-09"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/dial.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Dial",
+          "numbers": [
+            {
+              "number": "+919876543210"
+            }
+          ],
+          "timeout": 30,
+          "caller_id": "+911234567890"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/gather.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Gather",
+          "input": "dtmf",
+          "action_url": "https://example.com/handle-input",
+          "num_digits": 1,
+          "timeout": 5,
+          "say": {
+            "text": "Press 1 for sales, 2 for support, or 3 for billing."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/gather.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "You pressed 1. Connecting you to sales."
+        },
+        {
+          "verb": "Dial",
+          "numbers": [
+            {
+              "number": "+919123456789"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/hangup.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Thank you for calling. Goodbye."
+        },
+        {
+          "verb": "Hangup"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/hangup.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Your request has been processed. Have a great day!"
+        },
+        {
+          "verb": "Pause",
+          "length": 1
+        },
+        {
+          "verb": "Hangup",
+          "reason": "completed"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/hangup.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Thank you for your message. We'll get back to you soon."
+        },
+        {
+          "verb": "Hangup"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/hangup.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "I'm sorry, I didn't understand that. Please try again later. Goodbye."
+        },
+        {
+          "verb": "Hangup",
+          "reason": "rejected"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/hangup.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "You have exceeded the maximum number of attempts. Please contact support. Goodbye."
+        },
+        {
+          "verb": "Hangup",
+          "reason": "rejected"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/hangup.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Hangup"
+        },
+        {
+          "verb": "Say",
+          "text": "This will never be played."
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/index.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Hello world"
+        },
+        {
+          "verb": "Hangup"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/ivr.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Gather",
+          "action_url": "https://example.com/ivr/main",
+          "num_digits": 1,
+          "timeout": 6,
+          "say": {
+            "text": "Thanks for calling Acme. For sales, press 1. For support, press 2. To hear this again, press 9."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/ivr.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Gather",
+          "action_url": "https://example.com/ivr/support",
+          "num_digits": 1,
+          "say": {
+            "text": "For billing, press 1. For technical support, press 2. To go back, press 0."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/ivr.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Please leave a message after the tone."
+        },
+        {
+          "verb": "Record",
+          "action_url": "https://example.com/ivr/voicemail",
+          "max_length": 120,
+          "finish_on_key": "#"
+        },
+        {
+          "verb": "Say",
+          "text": "Thank you. Goodbye."
+        },
+        {
+          "verb": "Hangup"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/pause.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Please wait while we look up your account."
+        },
+        {
+          "verb": "Pause",
+          "length": 3
+        },
+        {
+          "verb": "Say",
+          "text": "Thank you for waiting."
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/pause.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Your account balance is 5000 rupees."
+        },
+        {
+          "verb": "Pause",
+          "length": 2
+        },
+        {
+          "verb": "Say",
+          "text": "Your next payment is due on April 15th."
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/pause.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Let me check that for you."
+        },
+        {
+          "verb": "Pause",
+          "length": 4
+        },
+        {
+          "verb": "Say",
+          "text": "I found your order. It was shipped yesterday."
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/pause.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "All agents are currently busy."
+        },
+        {
+          "verb": "Pause",
+          "length": 10
+        },
+        {
+          "verb": "Say",
+          "text": "Please continue to hold."
+        },
+        {
+          "verb": "Pause",
+          "length": 10
+        },
+        {
+          "verb": "Redirect",
+          "url": "https://example.com/check-queue"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/pause.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Please have your account number ready."
+        },
+        {
+          "verb": "Pause",
+          "length": 2
+        },
+        {
+          "verb": "Gather",
+          "input": "dtmf",
+          "action_url": "https://example.com/verify-account",
+          "say": {
+            "text": "Please enter your 10-digit account number."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/play.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Play",
+          "url": "https://example.com/hold-music.mp3"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/record.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Please leave a message after the beep."
+        },
+        {
+          "verb": "Record",
+          "max_length": 120
+        },
+        {
+          "verb": "Pause",
+          "length": 120
+        },
+        {
+          "verb": "Hangup"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/redirect.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Transferring you to a new menu."
+        },
+        {
+          "verb": "Redirect",
+          "url": "https://example.com/new-menu"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/redirect.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Gather",
+          "input": "dtmf",
+          "action_url": "https://example.com/route-call",
+          "say": {
+            "text": "Press 1 for sales, 2 for support."
+          }
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/redirect.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Welcome to TryVox."
+        },
+        {
+          "verb": "Redirect",
+          "url": "https://example.com/modules/authentication"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/redirect.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Redirect",
+          "url": "https://example.com/modules/main-menu"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/redirect.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Redirect",
+          "url": "https://example.com/new-flow"
+        },
+        {
+          "verb": "Say",
+          "text": "This will never be executed."
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/reject.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Reject",
+          "reason": "busy"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/reject.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Reject",
+          "reason": "rejected"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/reject.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Reject",
+          "reason": "busy"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/reject.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Goodbye"
+        },
+        {
+          "verb": "Hangup",
+          "reason": "completed"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/say.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Welcome to TryVox. Please hold while we connect your call.",
+          "voice": "en-US-Wavenet-D",
+          "language": "en-US"
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/stream.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Stream",
+          "url": "wss://voice.example.com/calls",
+          "track": "inbound_track",
+          "parameters": {
+            "agent_id": "support-assistant",
+            "language": "en-IN"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "source": "voxml/stream.mdx",
+    "document": {
+      "voxml_version": "1.0",
+      "instructions": [
+        {
+          "verb": "Say",
+          "text": "Please wait while I connect the assistant."
+        },
+        {
+          "verb": "Stream",
+          "url": "wss://assistant.example.com/media?session=short-lived-token",
+          "track": "inbound_track",
+          "parameters": {
+            "assistant": "customer-care",
+            "locale": "en-IN"
+          }
+        }
+      ]
+    }
+  }
+]
