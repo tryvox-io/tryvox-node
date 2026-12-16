@@ -1,0 +1,9 @@
+{
+  "secret": "whsec_tryvox_sdk_test_vector",
+  "timestamp": "1785320611",
+  "body": "{\"Event\":\"Hangup\",\"CallUUID\":\"c7a34e6f-9d1b-4c8e-a5f2-3b9d7e8c1a4f\",\"RequestID\":\"c7a34e6f-9d1b-4c8e-a5f2-3b9d7e8c1a4f\",\"Timestamp\":\"2026-04-09T10:32:50.456Z\",\"From\":\"+919876543210\",\"To\":\"+918045671234\",\"Direction\":\"outbound\",\"Status\":\"completed\",\"AccountId\":\"TJab12cd34\",\"Duration\":125,\"Billsec\":120}",
+  "event_header": "call.ended",
+  "expected_v1": "1625e26b226736a397791c86c7f7d870e2cbbf04b456fc9950df5c129af0408f",
+  "signature_header": "t=1785320611,v1=1625e26b226736a397791c86c7f7d870e2cbbf04b456fc9950df5c129af0408f",
+  "legacy_signature_header": "sha256=e3e4f4fcad8ab4aabd5ba0ef26222031220d158905e990669e075bfc711e3200"
+}
